@@ -1,0 +1,20 @@
+{
+  "name": "leading-words-prompt-improver",
+  "version": "1.0.0",
+  "description": "User-invocable-only prompt-improver skills (Claude 5.5, Gemini 4, and LLM-agnostic) powered by verbatim leading words from poporokop123/llm-leading-words.",
+  "author": {
+    "name": "JM",
+    "url": "https://github.com/poporokop123"
+  },
+  "homepage": "https://github.com/poporokop123/leading-words-prompt-improver",
+  "repository": "https://github.com/poporokop123/leading-words-prompt-improver",
+  "license": "MIT",
+  "keywords": [
+    "prompt-engineering",
+    "leading-words",
+    "skills",
+    "claude-5-5",
+    "gemini-4"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "leading-words-prompt-improver",
+  "displayName": "Leading-Words Prompt Improver",
+  "version": "1.0.0",
+  "description": "User-invocable-only prompt-improver skills (Claude 5.5, Gemini 4, and LLM-agnostic) powered by verbatim leading words from poporokop123/llm-leading-words.",
+  "author": {
+    "name": "JM",
+    "url": "https://github.com/poporokop123"
+  },
+  "homepage": "https://github.com/poporokop123/leading-words-prompt-improver",
+  "repository": "https://github.com/poporokop123/leading-words-prompt-improver"
+}

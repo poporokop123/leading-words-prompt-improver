@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "poporokop123-leading-words",
+  "description": "User-invocable-only prompt-improver skills powered by verbatim leading words.",
+  "owner": {
+    "name": "JM"
+  },
+  "plugins": [
+    {
+      "name": "leading-words-prompt-improver",
+      "description": "User-invocable-only prompt-improver skills (Claude 5.5, Gemini 4, and LLM-agnostic) powered by verbatim leading words from poporokop123/llm-leading-words.",
+      "version": "1.0.0",
+      "author": {
+        "name": "JM"
+      },
+      "source": "./",
+      "category": "productivity",
+      "keywords": [
+        "prompt-engineering",
+        "leading-words",
+        "skills"
+      ]
+    }
+  ]
+}

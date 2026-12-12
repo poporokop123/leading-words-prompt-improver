@@ -1,0 +1,26 @@
+{
+  "name": "leading-words-prompt-improver",
+  "description": "User-invocable-only prompt-improver skills (Claude 5.5, Gemini 4, and LLM-agnostic) powered by verbatim leading words from poporokop123/llm-leading-words.",
+  "author": {
+    "name": "JM"
+  },
+  "homepage": "https://github.com/poporokop123/leading-words-prompt-improver",
+  "repository": "https://github.com/poporokop123/leading-words-prompt-improver",
+  "keywords": [
+    "prompt-engineering",
+    "leading-words",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Leading-Words Prompt Improver",
+    "shortDescription": "User-invocable prompt improver for Claude 5.5, Gemini 4, and LLM-agnostic prompts.",
+    "longDescription": "Three manual-only slash skills (lw-prompt-agnostic, lw-prompt-claude, lw-prompt-gemini) that audit and rewrite draft prompts using verbatim leading words from poporokop123/llm-leading-words without executing the pasted draft.",
+    "developerName": "JM",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": "/lw-prompt-agnostic"
+  }
+}

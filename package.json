@@ -1,0 +1,44 @@
+{
+  "name": "leading-words-prompt-improver",
+  "version": "1.0.0",
+  "description": "User-invocable-only prompt-improver skills (Claude 5.5, Gemini 4, and LLM-agnostic) powered by verbatim leading words from poporokop123/llm-leading-words.",
+  "type": "module",
+  "license": "MIT",
+  "author": "JM <43913517+poporokop123@users.noreply.github.com>",
+  "homepage": "https://github.com/poporokop123/leading-words-prompt-improver",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poporokop123/leading-words-prompt-improver.git"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "prompt-engineering",
+    "leading-words",
+    "skills",
+    "claude-code",
+    "antigravity",
+    "codex",
+    "github-copilot",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "leading-words-prompt-improver": "./bin/install.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/smoke.test.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "plugin.json",
+    "gemini-extension.json",
+    ".claude-plugin/",
+    ".codex-plugin/",
+    "LICENSE",
+    "README.md"
+  ]
+}

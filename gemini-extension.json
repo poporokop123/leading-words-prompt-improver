@@ -1,0 +1,5 @@
+{
+  "name": "leading-words-prompt-improver",
+  "version": "1.0.0",
+  "description": "User-invocable-only prompt-improver skills (Claude 5.5, Gemini 4, and LLM-agnostic) powered by verbatim leading words from poporokop123/llm-leading-words."
+}
